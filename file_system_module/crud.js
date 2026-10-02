@@ -6,4 +6,4 @@ console.log("data:",data);
 //update file
 fs.appendFileSync("notes.txt","hello world")
 //delete file
-fs.rmSync("notes.txt")
+//fs.rmSync("notes.txt")
